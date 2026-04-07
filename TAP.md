@@ -29,52 +29,58 @@ Acredito que a tecnologia deve simplificar processos complexos. Minha motivaçã
 
 - Navegação Suave (Smooth Scroll): Quando o usuário clica no menu (ex: "Projetos"), a página desliza suavemente até a seção, em vez de pular direto.
 
-#Cronograma de Execução (4 Horas)
-Bloco 1: Planejamento e Estrutura (07:30 – 08:30)
+# Cronograma de Execução (4 Horas)
+## Bloco 1: Planejamento e Estrutura (07:30 – 08:30)
 
 - 07:30 - 08:00 | Definição da TAP: Preenchimento dos objetivos, justificativa, requisitos e riscos. É a base para não ter dúvidas durante o código.
 
 - 08:00 - 08:30 | Esqueleto HTML: Montagem da estrutura de todas as seções (Header, Stacks, Projetos, Formação e Footer) sem se preocupar com o design ainda.
 
-Bloco 2: Estilização e Identidade Visual (08:30 – 10:00)
+## Bloco 2: Estilização e Identidade Visual (08:30 – 10:00)
 
 - 08:30 - 09:15 | CSS Base e Layout: Configuração de cores (Dark Mode), fontes e o sistema de Grid/Flexbox para que o site seja responsivo.
 
 - 09:15 - 10:00 | Detalhamento Visual: Adição de bordas, efeitos de hover nos cards de projetos e ícones.
 
-Bloco 3: Refinamento e Conteúdo (10:00 – 11:00)
+## Bloco 3: Refinamento e Conteúdo (10:00 – 11:00)
 
 - 10:00 - 10:30 | Preenchimento de Projetos: Inserção dos textos reais (Missão 04, 4Rodas, Painel de Vagas) e links.
 
 - 10:30 - 11:00 | Interatividade Simples: Implementação de pequenos scripts JS (como o scroll suave ou animações de entrada).
 
-Bloco 4: Revisão e Entrega (11:00 – 11:30)
+## Bloco 4: Revisão e Entrega (11:00 – 11:30)
 
 - 11:00 - 11:15 | Testes de Responsividade: Abrir o site no modo de inspeção do navegador para garantir que tudo funciona no celular.
 
 - 11:15 - 11:30 | Revisão Final: Correção de textos (português) e ajustes finos de espaçamento.
 
-#Etapas Principais (Milestones)
+# Etapas Principais (Milestones)
 1.Planejamento Concluído (08:00)
 
 2.Estrutura Visual Pronta (10:00)
 
 3.Conteúdo e Revisão Final (11:30)
 
-#O que o projeto NÃO terá (Limites)
+# O que o projeto NÃO terá (Limites)
 - Sem Painel Administrativo: A edição de projetos e textos será feita direto no código (HTML), sem uma tela de login para alterar conteúdos.
 
 - Sem Banco de Dados em Tempo Real: As informações dos projetos serão estáticas no HTML ou em um arquivo JSON simples, sem conexão com Firebase ou MongoDB nesta fase.
 
 - Sem Animações Complexas: Não serão utilizadas bibliotecas pesadas de animação, para garantir a velocidade de carregamento e o cumprimento do prazo.
 
-#Entregáveis do Projeto (Seções da Landing Page)
-[ ] Seção de Apresentação (Hero): Impacto visual inicial com seu nome, cargo e uma frase de boas-vindas que resuma seu objetivo.
+# Entregáveis do Projeto (Seções da Landing Page)
+- Seção de Apresentação (Hero): Impacto visual inicial meu nome, cargo e uma frase de boas-vindas que resuma seu objetivo.
 
-[ ] Vitrine de Tecnologias (Habilidades): Exibição organizada das ferramentas que você domina (Node.js, Java, JavaScript, CSS, etc.).
+- Vitrine de Tecnologias (Habilidades): Exibição organizada das ferramentas que domino (Node.js, Java, JavaScript, CSS, etc.).
 
-[ ] Galeria de Projetos: Cards detalhados com os seus trabalhos principais (Missão 04, 4Rodas, Painel de Vagas), incluindo links e descrições.
+- Galeria de Projetos: Cards detalhados com os meus trabalhos principais, incluindo links e descrições.
 
-[ ] Histórico de Formação: Espaço dedicado ao 3º ano técnico e cursos extracurriculares (como os do Prof. Leonid).
+- Histórico de Formação: Espaço dedicado a informações academicas.
 
-[ ] Rodapé de Contato: Área final com e-mail, celular e links para redes profissionais (GitHub/LinkedIn).
+- Rodapé de Contato: Área final com e-mail, celular e links para redes profissionais (GitHub/LinkedIn).
+
+# Riscos e Ações de Mitigação
+| Riscos      | Impacto     | Plano de Ação (Mitigação)
+| ----------- | ----------- |--------------------------
+| Perfeccionismo Visual   | Title       |
+| Paragraph   | Text        |
