@@ -86,3 +86,17 @@ Acredito que a tecnologia deve simplificar processos complexos. Minha motivaçã
 | Erros de Sintaxe (JS/CSS)   | Médio  | Manter o código simples e funcional. Testar cada nova funcionalidade assim que for escrita.
 | Quebra de Responsividade    | Médio  | Utilizar a ferramenta de inspeção do navegador para testar o layout em telas menores a cada seção finalizada.
 | Falha na Publicação (Deploy)| Baixo  | Realizar o primeiro teste de subida para o GitHub Pages/Vercel com 20 minutos de antecedência (11:10).
+
+# Recursos
+## Software e Ferramentas
+- Editor de Código: Visual Studio Code (VS Code).
+- Navegador: Google Chrome / Brave (para testes de inspeção e responsividade).
+
+## Plataformas e Frameworks
+- Linguagens: HTML5, CSS3 e JavaScript.
+- Framework CSS: CSS puro .
+- Hospedagem (Deploy): [GitHub Pages](https://pages.github.com/)
+
+## Documentação
+- Gerenciamento: Markdown para a escrita da TAP e do README.
+- Repositório: GitHub para controle de versão.
