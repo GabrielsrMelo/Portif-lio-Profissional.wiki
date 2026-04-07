@@ -18,13 +18,13 @@ Acredito que a tecnologia deve simplificar processos complexos. Minha motivaçã
 5.Cópia Rápida de Contato: Um botão ou clique que copia seu e-mail ou número de celular direto para a área de transferência do usuário.
 
 # Requisitos Técnicos (Como o site se comporta)
-Design Responsivo: O site deve se adaptar perfeitamente a celulares, tablets e computadores (essencial para Front-end).
+- Design Responsivo: O site deve se adaptar perfeitamente a celulares, tablets e computadores (essencial para Front-end).
 
-Modo Escuro (Dark Mode): Como você curte a estética Rock Gothic, ter um seletor de tema (Lua/Sol) demonstra domínio de JavaScript e CSS.
+- Modo Escuro (Dark Mode): Como você curte a estética Rock Gothic, ter um seletor de tema (Lua/Sol) demonstra domínio de JavaScript e CSS.
 
-Carregamento Otimizado: Imagens leves e código limpo para que o site abra instantaneamente.
+- Carregamento Otimizado: Imagens leves e código limpo para que o site abra instantaneamente.
 
-Acessibilidade Básica: Uso de cores com bom contraste e textos alternativos (alt) nas imagens para leitores de tela.
+- Acessibilidade Básica: Uso de cores com bom contraste e textos alternativos (alt) nas imagens para leitores de tela.
 
-Navegação Suave (Smooth Scroll): Quando o usuário clica no menu (ex: "Projetos"), a página desliza suavemente até a seção, em vez de pular direto.
+- Navegação Suave (Smooth Scroll): Quando o usuário clica no menu (ex: "Projetos"), a página desliza suavemente até a seção, em vez de pular direto.
 #Cronograma Pessoal.
