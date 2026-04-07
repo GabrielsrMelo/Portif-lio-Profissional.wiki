@@ -80,7 +80,9 @@ Acredito que a tecnologia deve simplificar processos complexos. Minha motivaçã
 - Rodapé de Contato: Área final com e-mail, celular e links para redes profissionais (GitHub/LinkedIn).
 
 # Riscos e Ações de Mitigação
-| Riscos      | Impacto     | Plano de Ação (Mitigação)
-| ----------- | ----------- |--------------------------
-| Perfeccionismo Visual   | Title       |
-| Paragraph   | Text        |
+| Riscos                      | Impacto| Plano de Ação (Mitigação)
+| ----------------------------| -------|--------------------------------------------------------------------------------------------------------------
+| Perfeccionismo Visual       | Alto   | Seguir o cronograma à risca e deixar ajustes de cores/fontes para os últimos 30 minutos.
+| Erros de Sintaxe (JS/CSS)   | Médio  | Manter o código simples e funcional. Testar cada nova funcionalidade assim que for escrita.
+| Quebra de Responsividade    | Médio  | Utilizar a ferramenta de inspeção do navegador para testar o layout em telas menores a cada seção finalizada.
+| Falha na Publicação (Deploy)| Baixo  | Realizar o primeiro teste de subida para o GitHub Pages/Vercel com 20 minutos de antecedência (11:10).
